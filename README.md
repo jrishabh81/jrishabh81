@@ -1,5 +1,7 @@
 ## Hi there 👋
 
+[![Rishabh's GitHub stats](https://github-readme-stats.vercel.app/api?username=jrishabh81)](https://github.com/anuraghazra/github-readme-stats)
+
 <!--
 **jrishabh81/jrishabh81** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
